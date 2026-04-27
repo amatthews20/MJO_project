@@ -1,0 +1,11 @@
+.DS_Store
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.mypy_cache
+pySWE/.git
+pySWE/output
+fftw-3.3.10
